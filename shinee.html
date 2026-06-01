@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Magic Page</title>
+
+<style>
+body{
+    font-family: 'Comic Sans MS', cursive;
+    background: linear-gradient(135deg,#ffd6e7,#e0c3fc);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+
+.page{
+    text-align:center;
+}
+
+button{
+    padding:15px 25px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    font-size:18px;
+    margin:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+#magicBtn{
+    background:#ff7eb3;
+    color:white;
+}
+
+.option{
+    background:white;
+    color:#ff5e99;
+}
+
+#secondPage{
+    display:none;
+}
+</style>
+
+</head>
+<body>
+
+<!-- First Page -->
+<div id="firstPage" class="page">
+    <h1>✨ Welcome ✨</h1>
+    <button id="magicBtn">Open Magic 💖</button>
+</div>
+
+<!-- Second Page -->
+<div id="secondPage" class="page">
+    <h2>Choose a Button 🌸</h2>
+
+    <button class="option"
+        onclick="showMessage('You are sunshine ☀️')">
+        🌼
+    </button>
+
+    <button class="option"
+        onclick="showMessage('You are stronger than you think 🌷')">
+        🌸
+    </button>
+
+    <button class="option"
+        onclick="showMessage('Someone is smiling because of you 💕')">
+        💖
+    </button>
+
+    <button class="option"
+        onclick="showMessage('A little magic just for you ✨')">
+        ⭐
+    </button>
+</div>
+
+<script>
+
+document.getElementById("magicBtn").onclick = function(){
+    document.getElementById("firstPage").style.display = "none";
+    document.getElementById("secondPage").style.display = "block";
+};
+
+function showMessage(text){
+    alert(text);
+}
+
+</script>
+
+</body>
+</html>
